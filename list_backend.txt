@@ -1,0 +1,8 @@
+models
+node_modules
+routes
+.env
+.gitignore
+index.js
+package-lock.json
+package.json
